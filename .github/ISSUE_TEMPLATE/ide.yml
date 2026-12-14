@@ -1,0 +1,24 @@
+name: Ajukan ide
+description: Ceritakan pekerjaan yang bikin kamu mager.
+title: "Ide: "
+body:
+  - type: markdown
+    attributes:
+      value: Issue ini bisa dibaca semua orang. Jangan tulis kata sandi atau data pribadi.
+  - type: textarea
+    id: pekerjaan
+    attributes:
+      label: Apa yang kamu ulang terus?
+      placeholder: Setiap Senin saya menyalin angka dari lima berkas ke satu laporan.
+    validations:
+      required: true
+  - type: textarea
+    id: hasil
+    attributes:
+      label: Hasil seperti apa yang kamu mau?
+    validations:
+      required: true
+  - type: textarea
+    id: catatan
+    attributes:
+      label: Catatan lain
